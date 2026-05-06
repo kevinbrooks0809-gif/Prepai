@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -s 'https://wsqscmmuigkidxnfyfnn.supabase.co/rest/v1/profiles?limit=1' -H 'apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndzcXNjbW11aWdraWR4bmZ5Zm5uIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3Nzc1ODUyNSwiZXhwIjoyMDkzMzM0NTI1fQ.EMGeSReMWrCyw1yuq9jSBY_ZRfmEjafl5ord6Ov95t4' -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndzcXNjbW11aWdraWR4bmZ5Zm5uIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3Nzc1ODUyNSwiZXhwIjoyMDkzMzM0NTI1fQ.EMGeSReMWrCyw1yuq9jSBY_ZRfmEjafl5ord6Ov95t4')",
+      "Bash(\"C:\\\\Program Files\\\\nodejs\\\\node.exe\" node_modules/typescript/bin/tsc --noEmit)",
+      "Bash(npx tsc *)",
+      "Bash(npx next *)",
+      "Bash(npm list *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git branch *)",
+      "Bash(git remote *)",
+      "Bash(git rm *)"
+    ]
+  }
+}
