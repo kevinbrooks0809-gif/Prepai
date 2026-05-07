@@ -43,12 +43,12 @@ export default function LandingPage() {
             Practice with real questions candidates were asked at your target company.
             Get brutally honest AI feedback on every answer.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/signup" className="btn-primary text-base py-3 px-8 rounded-lg inline-flex items-center gap-2">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <Link href="/signup" className="btn-primary text-base py-3 px-8 rounded-lg inline-flex items-center gap-2 w-full sm:w-auto justify-center">
               Start practicing free
               <ArrowRight className="w-4 h-4" />
             </Link>
-            <Link href="#how-it-works" className="btn-secondary text-base py-3 px-8 rounded-lg">
+            <Link href="#how-it-works" className="btn-secondary text-base py-3 px-8 rounded-lg w-full sm:w-auto text-center">
               See how it works
             </Link>
           </div>
