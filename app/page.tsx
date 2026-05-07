@@ -28,7 +28,7 @@ export default function LandingPage() {
       </nav>
 
       {/* Hero */}
-      <section className="px-6 pt-24 pb-20 text-center">
+      <section className="px-6 pt-12 pb-20 text-center">
         <div className="max-w-3xl mx-auto">
           <div className="inline-flex items-center gap-2 bg-blue-50 text-[#1a56db] text-sm font-medium px-4 py-2 rounded-full mb-8">
             <Zap className="w-4 h-4" />
